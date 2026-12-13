@@ -14,8 +14,6 @@ http://nyaa.tracker.wf:7777/announce
 
 http://open.tracker.cl:1337/announce
 
-http://opentracker.lain.moscow:6969/announce
-
 http://retracker01-msk-virt.corbina.net:80/announce
 
 http://static.nyap2p.com:8080/announce
@@ -23,6 +21,8 @@ http://static.nyap2p.com:8080/announce
 http://t.overflow.biz:6969/announce
 
 http://torrentsmd.com:8080/announce
+
+http://tr.highstar.shop:80/announce
 
 http://tr.nyacat.pw:80/announce
 
@@ -48,6 +48,8 @@ http://tracker.qu.ax:6969/announce
 
 http://tracker.renfei.net:8080/announce
 
+http://tracker.xn--djrq4gl4hvoi.top:80/announce
+
 http://tracker.zhuqiy.dgj055.icu:80/announce
 
 http://tracker1.itzmx.com:8080/announce
@@ -55,6 +57,8 @@ http://tracker1.itzmx.com:8080/announce
 http://tracker2.dler.org:80/announce
 
 http://tracker3.itzmx.com:6961/announce
+
+http://www.all4nothin.net:80/announce.php
 
 http://www.wareztorrent.com:80/announce
 
@@ -73,6 +77,8 @@ https://t.213891.xyz:443/announce
 https://t1.hloli.org:443/announce
 
 https://tr.abiir.top:443/announce
+
+https://tr.abir.ga:443/announce
 
 https://tr.nyacat.pw:443/announce
 
@@ -102,6 +108,8 @@ https://tracker.vectahosting.eu:443/announce
 
 https://tracker.yume-hatsuyuki.moe:443/announce
 
+https://tracker.zhuqiy.com:443/announce
+
 https://tracker1.520.jp:443/announce
 
 https://tycho.sytes.net:443/announce
@@ -116,6 +124,8 @@ udp://[2a04:ac00:1:3dd8::1:2710]:2710/announce
 
 udp://admin.52ywp.com:6969/announce
 
+udp://anime-tracker.aruku.kro.kr:8081/announce
+
 udp://announce.augrains.com:6969/announce
 
 udp://archive.torrentonline.cc:42069/announce
@@ -129,8 +139,6 @@ udp://evan.im:6969/announce
 udp://exodus.desync.com:6969/announce
 
 udp://explodie.org:6969/announce
-
-udp://hidden.torrentonline.cc:42069/announce
 
 udp://ipv4announce.sktorrent.eu:6969/announce
 
@@ -212,6 +220,8 @@ udp://tracker.fastpeer.top:6969/announce
 
 udp://tracker.filemail.com:6969/announce
 
+udp://tracker.flatuslifir.is:6969/announce
+
 udp://tracker.fnix.net:6969/announce
 
 udp://tracker.gmi.gd:6969/announce
@@ -243,8 +253,6 @@ udp://tracker.skyts.net:6969/announce
 udp://tracker.startwork.cv:1337/announce
 
 udp://tracker.t-rb.org:6969/announce
-
-udp://tracker.theoks.net:6969/announce
 
 udp://tracker.torrent.eu.org:451/announce
 
